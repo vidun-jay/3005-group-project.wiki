@@ -1,1 +1,28 @@
-Welcome to the 3005-group-project wiki!
+# Project Roadmap
+## 🗃️ Tables Needed
+- [ ] Instructors
+
+## 🛠️ Features
+- [ ] Users need to be able to input health metrics
+- [ ] Dashboard needs to show user-specific data instead of dummy data
+- [ ] Users need to be able to schedule, reschedule, or cancel personal training sessions
+- [ ] Registering for group fitness classes need to be create a relationship to that class
+- [ ] Users need to see reminders for their sessions
+- [ ] Implement different dashboards for trainers and staff members
+    - [ ] Trainers should be able manage their schedules, view member profiles, and input progress notes after each training session
+    - [ ] Administrative staff should have features that allow them to oversee club resources effectively, like managing room bookings, monitoring fitness equipment maintenance, and updating class schedules
+- [ ] Administrative staff needs a robust system to oversee billing, process payments for membership fees, personal training sessions, and other services, and monitor club activities for quality assurance
+- [ ] Implement loyalty points system
+
+## 📝 Report
+### 2.1 Conceptual Design
+Explain the conceptual design of the database: the ER-diagram for the Health and Fitness Club, and assumptions made regarding cardinalities and participation types. Ensure that assumptions align with the problem statement in Section 1.
+
+### 2.2 Reduction to Relation Schemas
+Reduce your ER-diagram into relation schemas and list them.
+
+### 2.3 Normalization of Relation Schemas
+Given the problem statement and your design, write functional dependencies. Show that your schemas are in a good normal form or demonstrate their decomposition into one.
+
+### 2.4 Database Schema Diagram
+Show the final schema diagram for the club. It should resemble the schema diagram of a university database, as covered in this course.
