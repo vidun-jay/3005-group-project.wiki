@@ -1,6 +1,11 @@
 # Project Roadmap
 ## 🗃️ Tables Needed
-- [ ] Instructors
+- [ ] Instructors (id, name, type - personal or group, class times? - can have this in the instructor-class table)
+- [ ] Classes (instructor id, times, location - made up room numbers, class name/type - ex yoga, goal type - ex flexibility, ) - holds all classes
+- [ ] Classes (instructor id, times, location - made up room numbers, class type, goal type) - holds all group classes
+- [ ] Classes (instructor id, times, location - made up room numbers, class type, goal type) - holds all one-on-one classes - these might be redundant but if there's separate windows would it be easier to use separate tables? maybe include user id to make it more worth it?
+- [ ] Admin (id - could name this the sin#?, name, email or any other method of security - an attribute to store how they're accessing the admin board)
+- [ ] Schedule table for each instructor (instructor id, times, location, class type, goal type, student count)
 
 ## 🛠️ Features
 - [ ] Users need to be able to input health metrics
