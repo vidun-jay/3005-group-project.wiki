@@ -31,3 +31,16 @@ Given the problem statement and your design, write functional dependencies. Show
 
 ### 2.4 Database Schema Diagram
 Show the final schema diagram for the club. It should resemble the schema diagram of a university database, as covered in this course.
+
+## ✅ Requirements 
+Members have a first name, last name, email, unique member ID, and password.
+Each member has a profile. A profile has the user's info such as height, weight, and health metrics which are sleep quality, strength, speed, and endurance. The metrics are scored on a scale of 1-10. The profile also keeps track of exercise routines (maybe how often they do it? Favorite from a set of routines? idk how we wanna do this one), fitness achievements (idk how to do this part too), and health stats (same as metrics).
+The platform will also enable members to schedule, reschedule, or cancel personal training sessions with certified trainers. Furthermore, members can register for group fitness classes, workshops, and other events, ensuring they always stay updated with their schedules and receive timely
+reminders for their sessions.
+On the other side, the system should empower trainers with tools to manage their schedules, view member
+profiles, and input progress notes after each training session. Administrative staff, the backbone of the club’s
+operations, should have features that allow them to oversee club resources effectively. This includes managing
+room bookings, monitoring fitness equipment maintenance, and updating class schedules. Additionally, they
+should have a robust system to oversee billing, process payments for membership fees, personal training sessions,
+and other services, and monitor club activities for quality assurance. The club’s unique selling point is its loyalty
+program; every transaction earns members loyalty points, which can be redeemed for future services.
